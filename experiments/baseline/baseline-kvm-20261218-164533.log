@@ -1,0 +1,47 @@
+Run: 2026-12-18T16:45:45+03:00
+Host: host x86_64
+QEMU monitor: kvm support: enabled
+
+Guest: Debian GNU/Linux 13 (trixie)
+6.12.117+deb13-amd64
+
+Kernel journal:
+[    3.596285] guest kernel: audit: type=1400 audit(1797601542.672:3): apparmor="STATUS" operation="profile_load" profile="unconfined" name="1password" pid=343 comm="apparmor_parser"
+[    3.596318] guest kernel: audit: type=1400 audit(1797601542.672:4): apparmor="STATUS" operation="profile_load" profile="unconfined" name="QtWebEngineProcess" pid=347 comm="apparmor_parser"
+[    3.596342] guest kernel: audit: type=1400 audit(1797601542.676:5): apparmor="STATUS" operation="profile_load" profile="unconfined" name=4D6F6E676F444220436F6D70617373 pid=346 comm="apparmor_parser"
+[    3.600070] guest kernel: audit: type=1400 audit(1797601542.676:6): apparmor="STATUS" operation="profile_load" profile="unconfined" name="balena-etcher" pid=349 comm="apparmor_parser"
+[    3.604073] guest kernel: audit: type=1400 audit(1797601542.680:7): apparmor="STATUS" operation="profile_load" profile="unconfined" name="brave" pid=351 comm="apparmor_parser"
+[    3.604143] guest kernel: audit: type=1400 audit(1797601542.680:8): apparmor="STATUS" operation="profile_load" profile="unconfined" name="buildah" pid=352 comm="apparmor_parser"
+[    3.608025] guest kernel: audit: type=1400 audit(1797601542.684:9): apparmor="STATUS" operation="profile_load" profile="unconfined" name="busybox" pid=353 comm="apparmor_parser"
+[    3.608106] guest kernel: audit: type=1400 audit(1797601542.684:10): apparmor="STATUS" operation="profile_load" profile="unconfined" name="Xorg" pid=348 comm="apparmor_parser"
+
+Tool versions and audit status:
+auditd	1:4.0.2-2+deb13u1
+strace	6.13+ds-1
+active
+enabled 1
+failure 1
+pid 440
+rate_limit 0
+backlog_limit 8192
+lost 0
+backlog 0
+backlog_wait_time 60000
+backlog_wait_time_actual 0
+loginuid_immutable 0 unlocked
+
+strace:
+openat(AT_FDCWD, "/tmp/tmp.example/test.txt", O_WRONLY|O_CREAT|O_APPEND, 0666) = 3
+write(1, "NIR_BASELINE\n", 13)          = 13
+
+File contents:
+NIR_BASELINE
+
+Audit event:
+----
+type=PROCTITLE msg=audit(12/18/26 13:45:45.064:165) : proctitle=/bin/sh -c printf "%s\n" NIR_BASELINE >> "$1" sh /tmp/tmp.example/test.txt 
+type=PATH msg=audit(12/18/26 13:45:45.064:165) : item=0 name=/tmp/tmp.example/test.txt inode=11 dev=00:22 mode=file,664 ouid=guestuser ogid=guestuser rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=CWD msg=audit(12/18/26 13:45:45.064:165) : cwd=/home/guestuser 
+type=SYSCALL msg=audit(12/18/26 13:45:45.064:165) : arch=x86_64 syscall=openat success=yes exit=3 a0=AT_FDCWD a1=[addr] a2=O_WRONLY|O_CREAT|O_APPEND a3=0x1b6 items=1 ppid=597 pid=600 auid=guestuser uid=guestuser gid=guestuser euid=guestuser suid=guestuser fsuid=guestuser egid=guestuser sgid=guestuser fsgid=guestuser tty=ttyS0 ses=1 comm=sh exe=/usr/bin/dash subj=unconfined key=nir_baseline_file 
+
+NIR_RUN_STATUS=0

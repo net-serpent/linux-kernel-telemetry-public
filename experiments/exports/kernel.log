@@ -1,0 +1,20 @@
+Dec 21 12:12:21 guest kernel: bochs-drm 0000:00:02.0: vgaarb: deactivate vga console
+Dec 21 12:12:21 guest kernel: Console: switching to colour dummy device 80x25
+Dec 21 12:12:21 guest kernel: [drm] Found bochs VGA, ID 0xb0c5.
+Dec 21 12:12:21 guest kernel: [drm] Framebuffer size 16384 kB @ 0xfd000000, mmio @ 0xfebf0000.
+Dec 21 12:12:21 guest kernel: [drm] Found EDID data blob.
+Dec 21 12:12:21 guest kernel: [drm] Initialized bochs-drm 1.0.0 for 0000:00:02.0 on minor 0
+Dec 21 12:12:21 guest kernel: fbcon: bochs-drmdrmfb (fb0) is primary device
+Dec 21 12:12:21 guest kernel: Console: switching to colour frame buffer device 160x50
+Dec 21 12:12:21 guest kernel: bochs-drm 0000:00:02.0: [drm] fb0: bochs-drmdrmfb frame buffer device
+Dec 21 12:12:22 guest kernel: random: crng init done
+Dec 21 12:12:22 guest kernel: audit: type=1400 audit(1797855142.412:2): apparmor="STATUS" operation="profile_load" profile="unconfined" name="Discord" pid=339 comm="apparmor_parser"
+Dec 21 12:12:22 guest kernel: audit: type=1400 audit(1797855142.412:3): apparmor="STATUS" operation="profile_load" profile="unconfined" name="1password" pid=338 comm="apparmor_parser"
+Dec 21 12:12:22 guest kernel: audit: type=1400 audit(1797855142.416:4): apparmor="STATUS" operation="profile_load" profile="unconfined" name=4D6F6E676F444220436F6D70617373 pid=340 comm="apparmor_parser"
+Dec 21 12:12:22 guest kernel: audit: type=1400 audit(1797855142.416:5): apparmor="STATUS" operation="profile_load" profile="unconfined" name="QtWebEngineProcess" pid=341 comm="apparmor_parser"
+Dec 21 12:12:22 guest kernel: audit: type=1400 audit(1797855142.424:6): apparmor="STATUS" operation="profile_load" profile="unconfined" name="balena-etcher" pid=343 comm="apparmor_parser"
+Dec 21 12:12:22 guest kernel: audit: type=1400 audit(1797855142.428:7): apparmor="STATUS" operation="profile_load" profile="unconfined" name="brave" pid=346 comm="apparmor_parser"
+Dec 21 12:12:22 guest kernel: audit: type=1400 audit(1797855142.432:8): apparmor="STATUS" operation="profile_load" profile="unconfined" name="buildah" pid=347 comm="apparmor_parser"
+Dec 21 12:12:22 guest kernel: audit: type=1400 audit(1797855142.432:9): apparmor="STATUS" operation="profile_load" profile="unconfined" name="busybox" pid=348 comm="apparmor_parser"
+Dec 21 12:12:22 guest kernel: audit: type=1400 audit(1797855142.436:10): apparmor="STATUS" operation="profile_load" profile="unconfined" name="cam" pid=349 comm="apparmor_parser"
+Dec 21 12:12:22 guest kernel: audit: type=1400 audit(1797855142.436:11): apparmor="STATUS" operation="profile_load" profile="unconfined" name="ch-checkns" pid=350 comm="apparmor_parser"
